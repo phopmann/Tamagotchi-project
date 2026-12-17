@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <link rel="stylesheet" href="../css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamagotchi - Peter</title>
+</head>
+
+<body>
+
+<div id="loading-screen">
+    <h1>PIXELPAW
+ PRODUCTIONS PRESENTS</h1>
+    <p>Loading...</p>
+</div>
+
+<audio id="startup-audio" src="Audio/startup.mp3"></audio>
+
+   <main class="tamagotchi">
+ 
+   <header>
+    <h1>Tamagotchi</h1>
+    </header>
+
+    <section class="pet">
+
+        <img src="../Pictures/Normal cat.png" id="pet-image" alt="My cat">
+
+        <div class="info">
+            <label for="pet-name">Name your pet:</label>
+            <input type="text" id="pet-name" placeholder="Enter your pets name">
+        </div>
+
+        <div class="info">
+            <p>Age:</p>
+            <p id="pet-age">0 days</p>
+        </div>
+
+    </section>
+
+    <section class="statistics">
+
+       <div class="status">
+        <h3>Status</h3>
+
+        <p>Health: Healthy</p>
+        <p>Happiness: Happy</p>
+        <p>Energy: Well rested</p>
+        <p>Hygiene: Clean</p>
+    </div>
+
+<div class="stat">
+    <p>Hunger</p>
+    <div class="progress-bar">
+        <div class="progress"></div>
+    </div>
+</div>
+
+    </section>
+  
+    <section class="actions">
+
+         <button onclick="feedPet()">
+        <img src="../Pictures/food8bit.png" alt="">
+        Feed
+    </button>
+
+    <button onclick="playWithPet()">
+          <img src="../Pictures/play8bit.png" alt="">
+          Play
+    </button>
+    
+    <button onclick="cleanPet()">
+        <img src="../Pictures/clean8bit.png" alt="">
+        Clean
+    </button>
+
+    <button onclick="letPetSleep()">
+        <img src="../Pictures/sleep8bit.png" alt="">
+        Sleep
+    </button>
+
+    </section>
+
+ <section class="chat">
+
+    <h2>Pet Thoughts</h2>
+
+    <div class="chat-messages" id="chat-messages">
+
+    </div>
+
+</section>
+    
+</main>  
+
+ <script src="../JAVASCRIPT/script.js"></script>
+
+</body>
+</html>
